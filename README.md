@@ -4,10 +4,10 @@ I come from a Product Management background and am transitioning toward Applied 
 
 ### Interests
 - Causal inference (DiD, panel data)
-- Policy and product impact evaluation
+- Product, Technology and Policy impact evaluation
 - Reproducible research workflows
 
-### Current focus
+### Current Learning
 - Building a GitHub-based research portfolio
 - Replicating applied econometrics papers
 - Using Python (statsmodels, linearmodels)
