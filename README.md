@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Thanh Hoai 👋
 
-<!--
-**Thanhhoai-Nguyen/Thanhhoai-Nguyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I come from a Product Management background and am transitioning toward Applied Economics and empirical research.
 
-Here are some ideas to get you started:
+### Interests
+- Causal inference (DiD, panel data)
+- Policy and product impact evaluation
+- Reproducible research workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current focus
+- Building a GitHub-based research portfolio
+- Replicating applied econometrics papers
+- Using Python (statsmodels, linearmodels)
+
+This GitHub profile documents my learning and research-oriented projects.
