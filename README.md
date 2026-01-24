@@ -1,32 +1,56 @@
 ## Hi, I'm Thanh Hoai 👋
 
-I come from a Fintech product background and am preparing for a PhD in Applied Economics,
-with a focus on causal inference and the economic impacts of Agentic AI and technology.
+## About
 
-My research interest lies in studying how advanced AI systems — particularly
-Retrieval-Augmented Generation (RAG) and Agentic AI — affect economic outcomes,
-organizational behavior, and institutions, using applied econometric methods.
+I am building a research-oriented GitHub portfolio in preparation for a PhD in Applied Economics, with a focus on causal inference and empirical analysis of technology and AI-related institutional change.
 
-## Research Interests
-- Applied microeconomics of technology and AI
-- Causal inference (Difference-in-Differences, panel data, event studies)
-- Economic impacts of Agentic AI and algorithmic decision-making
-- AI and technology adoption in firms and financial markets (Fintech context)
-- Governance, incentives, and organizational responses to AI adoption
-- Reproducible and transparent research workflows
+My background is in Fintech product development, where I worked on system-level design, data workflows, and decision-making processes. This repository documents my transition toward empirical research through independent replication, methodological learning, and applied coding work.
 
-## Methods & Tools
-- Econometrics: DiD, fixed effects, event-study designs
-- Programming: Python (statsmodels, linearmodels, pandas)
+The projects here are designed to be reproducible and transparent, emphasizing empirical strategy, identification, and implementation rather than production-level engineering.
+
+---
+
+## Research Focus
+
+My current work centers on empirical questions at the intersection of technology, organizations, and economic outcomes, including:
+
+- Applied microeconomics of technology and AI  
+- Causal inference using panel data and quasi-experimental designs  
+- Economic and organizational impacts of AI-driven decision systems  
+- Technology adoption and institutional responses in firms and markets  
+
+AI systems (e.g., Agentic AI) are treated as economic or institutional shocks rather than as engineering objects.
+
+---
+
+## Methods
+
+I primarily work with applied econometric and empirical research tools, including:
+
+- Difference-in-Differences (DiD)
+- Event-study designs
+- Fixed effects and panel data methods
+- Replication and robustness analysis
+
+---
+
+## Tools
+
+- Programming: Python (pandas, statsmodels, linearmodels)
 - Research workflow: data cleaning, replication, version control (Git/GitHub)
+- Reproducibility: structured repositories, documented assumptions, executable code
 
-## Current Focus
-- Replicating applied econometrics papers on technology and institutional change
-- Designing DiD and event-study frameworks where Agentic AI adoption is treated as
-  an institutional or technological shock
-- Building a GitHub-based research portfolio in preparation for PhD applications
-  in Applied Economics
+---
 
-This GitHub profile documents my learning process and research-oriented projects,
-with an emphasis on empirical methods and identification strategies rather than
-AI system engineering.
+## Current Work
+
+- Replicating applied econometrics papers on technology, regulation, and institutional change
+- Designing DiD and event-study frameworks where AI adoption is modeled as an exogenous or quasi-exogenous shock
+- Developing a reproducible research portfolio suitable for PhD-level evaluation
+
+---
+
+## Note
+
+This GitHub profile documents my learning process through implementation and replication.  
+The emphasis is on empirical reasoning, identification strategies, and independent problem-solving rather than AI system engineering.
