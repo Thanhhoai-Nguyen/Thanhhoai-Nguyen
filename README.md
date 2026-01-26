@@ -4,7 +4,7 @@
 
 I am building a research-oriented GitHub portfolio in preparation for a PhD in Applied Economics, with a focus on causal inference and empirical analysis of technology and AI-related institutional change.
 
-My background is in Fintech product development, where I worked on system-level design, data workflows, and decision-making processes. This repository documents my transition toward empirical research through independent replication, methodological learning, and applied coding work.
+My background is in Fintech product management, where I worked on system-level design, data workflows, and decision-making processes. This repository documents my transition toward empirical research through independent replication, methodological learning, and applied coding work.
 
 The projects here are designed to be reproducible and transparent, emphasizing empirical strategy, identification, and implementation rather than production-level engineering.
 
@@ -12,7 +12,7 @@ The projects here are designed to be reproducible and transparent, emphasizing e
 
 ## Research Focus
 
-My current work centers on empirical questions at the intersection of technology, organizations, and economic outcomes, including:
+My current research centers on empirical questions at the intersection of technology, organizations, and economic outcomes, including:
 
 - Applied microeconomics of technology and AI  
 - Causal inference using panel data and quasi-experimental designs  
